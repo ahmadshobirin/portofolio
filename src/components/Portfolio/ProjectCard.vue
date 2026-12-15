@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import type { Project } from '../../types';
+import ProjectCover from './ProjectCover.vue';
+import TechTag from '../shared/TechTag.vue';
 
 defineProps<{
   project: Project;
@@ -7,20 +9,17 @@ defineProps<{
 </script>
 
 <template>
-  <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-    <img :src="project.image" :alt="project.title" class="w-full h-48 object-cover" />
-    <div class="p-6 space-y-4">
-      <span class="text-sm text-accent-600 font-medium">{{ project.category }}</span>
-      <h3 class="text-xl font-semibold text-elegant-800">{{ project.title }}</h3>
-      <p class="text-elegant-600">{{ project.description }}</p>
-      <div class="flex flex-wrap gap-2">
-        <span v-for="tech in project.technologies" :key="tech" class="tag">
-          {{ tech }}
-        </span>
+  <div class="flex flex-col bg-elegant-100 rounded-lg overflow-hidden border border-elegant-200 hover:border-elegant-900 hover:-translate-y-0.5 transition-[transform,border-color] duration-200 ease-out">
+    <ProjectCover :project="project" />
+    <div class="flex flex-1 flex-col p-6 space-y-4">
+      <h3 class="text-xl font-medium tracking-tight text-elegant-900">{{ project.title }}</h3>
+      <p class="text-elegant-700">{{ project.description }}</p>
+      <div v-if="project.technologies.length" class="flex flex-wrap gap-2">
+        <TechTag v-for="tech in project.technologies" :key="tech" :name="tech" />
       </div>
-      <div class="pt-4">
+      <div class="pt-4 mt-auto">
         <router-link :to="{ name: 'portfolio-detail', params: { id: project.id } }"
-          class="btn-primary inline-block">
+          class="btn-primary">
           View Details
         </router-link>
       </div>

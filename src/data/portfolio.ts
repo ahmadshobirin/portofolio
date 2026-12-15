@@ -1,47 +1,32 @@
-import { backendProjects } from './projects/backend';
-import { fullstackProjects } from './projects/fullstack';
+import { amarthaProjects } from './projects/amartha';
+import { clientProjects } from './projects/clients';
 import type { Project, CareerPosition } from '../types';
 
-export const projects: Project[] = [
-  ...backendProjects,
-  ...fullstackProjects
-];
+export const projects: Project[] = [...amarthaProjects, ...clientProjects];
 
 export const careerPositions: CareerPosition[] = [
   {
     title: 'Software Engineer',
-    company: 'Current Company',
+    company: 'Amartha Mikro Fintek, Jakarta',
     period: '2021 - Present',
-    description: `In my capacity as a Backend Developer at Amartha, I shoulder diverse responsibilities including disbursement management, billing allocation,
-    installment payment execution, and integration of payment gateways. My core emphasis revolves around meticulously developing and upholding the
-    organization's backend systems, thus ensuring seamless and efficient workflow.`,
-    technologies: ['Golang', 'Microservices', 'REST APIs', 'GRPC', 'Distributed Systems', 'PostgreSQL',],
+    description:
+      'I work in the Lending domain, building and maintaining the backend behind loan origination and servicing. That covers disbursement, billing allocation, installment payments, payment gateway integration and agreement (akad) handling. I also design cross-cutting features such as the multi-partner loan platform, a centralized survey service and customer reporting.',
+    technologies: ['Go', 'PostgreSQL', 'Kafka', 'Redis', 'Elasticsearch'],
   },
   {
     title: 'Backend Developer',
     company: 'Twiscode, Surabaya',
     period: '2020 - 2021',
-    description: `I am a pivotal member of the Ecommerce Development team, serving with distinction as a Backend Developer. 
-    My role spans crafting Restful/REST APIs and seamless integration with payment and logistics domains, all elegantly realized through Golang. 
-    I also engage directly with clients, ensuring real-time alignment with their preferences, and champion pilot projects to elevate our development paradigm.`,
-    technologies: ['Golang', 'OAuth2', 'Payment Gateway', 'Logistics API', 'PostgreSQL', 'MongoDB'],
-  },
-  {
-    title: 'Part-time Trainer',
-    company: 'Lazday, Surabaya',
-    period: '2019 - 2021',
-    description: `As a part-time trainer at Lazday, I delivered both video and written learning materials. 
-    I designed and taught a Laravel full-stack course with a real case-study implementation, focusing on practical, production-ready patterns.
-    This was before the AI era, so all content creation and course development were fully manual.`,
-    technologies: ['Laravel', 'PHP', 'MySQL', 'REST APIs', 'Course Design', 'Video Production', 'Technical Writing'],
+    description:
+      'I was part of the e-commerce team. I built REST APIs in Golang and integrated them with payment and logistics services. I worked with clients directly to keep delivery on their requirements, and led pilot projects that improved how the team worked.',
+    technologies: ['Golang', 'REST APIs', 'Payment services', 'Logistics services'],
   },
   {
     title: 'Full Stack Developer',
     company: 'Quantum Leap, Surabaya',
     period: '2017 - 2020',
-    description: `In my early career, I led ERP and Trading programdevelopment for diverse sectors. As a skilled Full
-          Stack Developer, I ensured timely project delivery, excelling in client, team, and managementcommunication. 
-          I orchestrated system architecture using Laravel, Query, Ajax, MySQL, PostgreSQL, and managed AWS servers for monitoring and upgrades.`,
-    technologies: ['PHP', 'Laravel', 'MySQL', 'PostgreSQL', 'AWS', "REST APIs"],
-  }
+    description:
+      'I led ERP and trading application development for clients in several sectors, mainly in Laravel. I delivered projects on schedule while working with clients, the team and management. I designed system architecture and managed the AWS servers for monitoring and upgrades.',
+    technologies: ['Laravel', 'PHP', 'jQuery', 'Ajax', 'MySQL', 'PostgreSQL', 'AWS'],
+  },
 ];

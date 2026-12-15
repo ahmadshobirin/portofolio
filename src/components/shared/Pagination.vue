@@ -34,8 +34,8 @@ const goToPage = (page: number) => {
       class="pagination-button"
       :class="[
         currentPage === page 
-          ? 'bg-accent-600 text-white shadow-md transform scale-105' 
-          : 'hover:bg-accent-100 hover:text-accent-700'
+          ? 'bg-elegant-900 text-elegant-50'
+          : 'hover:bg-elegant-200 hover:text-elegant-900'
       ]"
       :aria-current="currentPage === page ? 'page' : undefined"
     >
@@ -56,7 +56,7 @@ const goToPage = (page: number) => {
 
 <style scoped>
 .pagination-button {
-  @apply px-4 py-2 rounded-md bg-elegant-100 text-elegant-700 
-         transition-all duration-200 ease-in-out;
+  @apply px-4 min-h-11 rounded-full bg-elegant-100 text-elegant-700 font-mono text-xs
+         transition-colors duration-150 ease-out;
 }
 </style>

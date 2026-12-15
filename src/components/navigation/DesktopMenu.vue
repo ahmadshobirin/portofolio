@@ -12,8 +12,8 @@ defineProps<{
     <button v-for="item in navigation" 
       :key="item.name"
       @click="onNavClick(item.href)"
-      class="text-elegant-700 hover:text-accent-600 px-3 py-2 text-sm font-medium">
-      {{ item.name }}
+      class="label px-3 py-2 min-h-11 hover:text-elegant-900">
+      <span class="link-draw pb-0.5">{{ item.name }}</span>
     </button>
   </div>
 </template>

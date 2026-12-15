@@ -22,10 +22,10 @@ watch(() => props.category, () => {
 <template>
   <div class="space-y-8">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <ProjectCard 
-        v-for="project in paginatedItems" 
-        :key="project.id" 
-        :project="project" 
+      <ProjectCard
+        v-for="project in paginatedItems"
+        :key="project.id"
+        :project="project"
       />
     </div>
     

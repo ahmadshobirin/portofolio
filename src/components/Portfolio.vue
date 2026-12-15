@@ -4,7 +4,7 @@ import { projects } from '../data/portfolio';
 import CategoryFilter from './Portfolio/CategoryFilter.vue';
 import ProjectList from './Portfolio/ProjectList.vue';
 
-const categories = ['All', 'Backend', 'Full Stack', 'Web'];
+const categories = ['All', ...new Set(projects.map(project => project.category))];
 const selectedCategory = ref('All');
 
 const filteredProjects = computed(() => {
@@ -16,7 +16,7 @@ const filteredProjects = computed(() => {
 </script>
 
 <template>
-  <section id="portfolio" class="bg-gray-50 dark:bg-elegant-900">
+  <section id="portfolio" class="bg-elegant-50">
     <div class="section-container">
       <h2 class="section-title">Portfolio</h2>
       <CategoryFilter 

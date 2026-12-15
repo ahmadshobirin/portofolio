@@ -10,13 +10,13 @@ const emit = defineEmits<{
 </script>
 
 <template>
-  <div class="flex justify-center gap-4 mb-8">
+  <div class="flex flex-wrap gap-2 mb-8">
     <button v-for="category in categories" :key="category"
       :class="[
-        'px-4 py-2 rounded-full transition-colors',
+        'px-4 min-h-11 rounded-full font-mono text-xs uppercase tracking-[0.12em] transition-colors',
         selectedCategory === category
-          ? 'bg-accent-600 text-white shadow-md'
-          : 'bg-elegant-100 text-elegant-700 hover:bg-accent-100 hover:text-accent-700'
+          ? 'bg-elegant-900 text-elegant-50'
+          : 'border border-elegant-300 text-elegant-700 hover:border-elegant-900 hover:text-elegant-900'
       ]"
       @click="emit('select', category)">
       {{ category }}

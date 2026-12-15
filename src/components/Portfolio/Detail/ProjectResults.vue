@@ -8,7 +8,7 @@ defineProps<{
 
 <template>
   <section>
-    <h2 class="text-2xl font-bold mb-4 text-elegant-800">Key Results</h2>
+    <h2 class="text-2xl font-medium tracking-tight mb-4 text-elegant-900">Key Results</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
       <div v-for="result in project.details?.results" :key="result"
         class="card">

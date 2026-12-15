@@ -7,6 +7,10 @@
     --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   }
 
+  html {
+    scroll-padding-top: 4rem;
+  }
+
   :focus-visible {
     outline: 2px solid theme('colors.elegant.900');
     outline-offset: 3px;

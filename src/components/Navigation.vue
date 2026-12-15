@@ -25,7 +25,7 @@ const toggleMenu = () => {
 </script>
 
 <template>
-  <nav aria-label="Primary" class="bg-elegant-50/90 backdrop-blur border-b border-elegant-200 fixed w-full top-0 z-50">
+  <nav aria-label="Primary" class="bg-elegant-50/95 border-b border-elegant-200 fixed w-full top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between h-16">
         <div class="flex items-center">

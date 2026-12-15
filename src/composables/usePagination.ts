@@ -1,4 +1,5 @@
 import { ref, computed } from 'vue';
+import { scrollToElement } from './smoothScroll';
 
 export function usePagination<T>(itemsGetter: () => T[], itemsPerPage: number) {
   const currentPage = ref(1);
@@ -14,8 +15,8 @@ export function usePagination<T>(itemsGetter: () => T[], itemsPerPage: number) {
   const goToPage = (page: number) => {
     if (page >= 1 && page <= totalPages.value) {
       currentPage.value = page;
-      // Smooth scroll to top of list
-      document.getElementById('portfolio')?.scrollIntoView({ behavior: 'smooth' });
+      const list = document.getElementById('portfolio');
+      if (list) scrollToElement(list);
     }
   };
 

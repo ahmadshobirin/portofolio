@@ -1,4 +1,5 @@
 import { useRouter } from 'vue-router';
+import { scrollToElement } from './smoothScroll';
 
 export function useScrollNavigation() {
   const router = useRouter();
@@ -16,14 +17,7 @@ export function useScrollNavigation() {
 
     const element = document.getElementById(cleanSectionId);
     if (element) {
-      const navHeight = 64; // Height of the fixed navigation bar
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - navHeight;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
+      scrollToElement(element);
     }
   };
 

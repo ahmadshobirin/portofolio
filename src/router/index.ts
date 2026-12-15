@@ -6,17 +6,17 @@ const router = createRouter({
   routes,
   scrollBehavior(to, _from, savedPosition) {
     if (savedPosition) {
-      return savedPosition;
+      return { ...savedPosition, behavior: 'instant' };
     }
     if (to.hash) {
       const navHeight = 64;
       return {
         el: to.hash,
-        behavior: 'smooth',
+        behavior: 'auto',
         top: navHeight,
       };
     }
-    return { top: 0 };
+    return { top: 0, behavior: 'instant' };
   },
 });
 

@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { projects } from '../data/portfolio';
-
 const base = import.meta.env.BASE_URL;
 const email = 'mailto:ahmadshobirin.dev@gmail.com';
 const cv = `${base}${encodeURI('Ahmad-Shobirin-CV-2026.pdf')}`;
@@ -8,8 +6,7 @@ const photo = `${base}images/profile-snapseed-r.jpg`;
 
 const facts = [
   { label: 'Since', value: '2017' },
-  { label: 'Now at', value: 'Amartha' },
-  { label: 'Projects', value: String(projects.length) },
+  { label: 'Focus', value: 'Go, PostgreSQL, Kafka' },
 ];
 </script>
 
@@ -19,9 +16,6 @@ const facts = [
       class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[calc(100svh-4rem)] py-12 grid items-center gap-10 lg:gap-16 lg:grid-cols-12"
     >
       <div class="lg:col-span-7">
-        <p class="enter label" style="--i: 0">
-          Ahmad Shobirin · Software Engineer
-        </p>
         <h1
           class="enter mt-4 text-4xl sm:text-5xl lg:text-6xl font-medium tracking-[-0.04em] leading-[1.02] text-elegant-900 text-balance"
           style="--i: 1"
@@ -29,8 +23,7 @@ const facts = [
           Backend engineer building lending and payment systems in Go.
         </h1>
         <p class="enter mt-6 max-w-xl text-lg text-elegant-700 leading-relaxed" style="--i: 2">
-          Nine years in production. At Amartha I work on loan origination, disbursement and
-          installment payments. Before that I built ERP systems in Laravel.
+          Nine years shipping backends, from Laravel ERPs to Go microservices.
         </p>
 
         <div class="enter mt-8 flex flex-col sm:flex-row gap-3" style="--i: 3">

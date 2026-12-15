@@ -30,7 +30,7 @@ export const clientProjects: Project[] = [
     year: '2020',
     client: 'Twiscode, Surabaya',
     description:
-      'An end-to-end school information system with a mobile app and a back office: student data, scheduling, attendance, grading and teacher-parent communication.',
+      'Co-led this end-to-end school information system as the backend engineer: modular Go (Fiber) APIs for the mobile app and the back office, with Google and Apple sign-in.',
     technologies: ['Go', 'Fiber', 'OAuth', 'Modular Architecture'],
     details: {
       overview: [
@@ -69,7 +69,7 @@ export const clientProjects: Project[] = [
     year: '2019',
     client: 'CV. Roda Mas Motor (Honda dealer), Situbondo',
     description:
-      'An ERP for a Honda motorcycle dealership: purchasing, sales, service, inventory and accounting in one web platform.',
+      'Designed the modular architecture of an ERP for a Honda motorcycle dealership: purchasing, sales, service, inventory and accounting, with automated accounting postings.',
     technologies: ['Laravel'],
     details: {
       overview: [
@@ -139,7 +139,7 @@ export const clientProjects: Project[] = [
     year: '2018',
     client: 'Quantum Leap, Surabaya',
     description:
-      'A back office and REST APIs for the mobile app, so sales happen on every floor and customers pay at the cashier without itemizing.',
+      'Led the project and met the client directly as full stack developer: built the back office and the REST APIs for the mobile app, so sales happen on every floor and customers pay at the cashier.',
     technologies: ['Laravel', 'REST API'],
     details: {
       overview: [
@@ -156,7 +156,7 @@ export const clientProjects: Project[] = [
     year: '2017 - 2018',
     client: 'CV. Waru Agung, Malang',
     description:
-      'A custom ERP for a trading company that unifies purchasing, marketing, inventory and accounting.',
+      'Designed from the ground up, on a modular architecture, a custom ERP for a trading company that unifies purchasing, marketing, inventory and accounting.',
     technologies: ['Laravel'],
     details: {
       overview: [

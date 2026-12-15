@@ -51,7 +51,7 @@ export const amarthaProjects: Project[] = [
     year: '2025',
     client,
     description:
-      'Tiered pricing engine for the paylater product built with Telkomsel, plus agreement and payment flows.',
+      'Built the tiered pricing engine and contributed to the agreement and payment flows of the Telkomsel paylater product, on Go microservices with clean architecture.',
     technologies: ['Go', 'Kafka', 'Redis', 'PostgreSQL', 'Echo', 'Iris', 'Microservices', 'Clean Architecture'],
     details: {
       overview: [
@@ -68,7 +68,7 @@ export const amarthaProjects: Project[] = [
     year: '2025',
     client,
     description:
-      'A multi-partner loan platform that replaced manual file uploads and single-partner support.',
+      'Co-designed and built from the ground up a multi-partner loan platform on clean, modular architecture, with a GCS, Pub/Sub and Kafka pipeline replacing manual file uploads.',
     technologies: ['Go', 'Kafka', 'PostgreSQL', 'Google Cloud Storage', 'Pub/Sub', 'Clean Architecture'],
     details: {
       overview: [
@@ -93,7 +93,7 @@ export const amarthaProjects: Project[] = [
     year: '2023',
     client,
     description:
-      'Schedules Business Partners to visit borrowers with upcoming due dates, to improve on-time repayment.',
+      'Built a Go scheduler with Firebase push notifications that sends Business Partners to borrowers with upcoming due dates, to improve on-time repayment.',
     technologies: ['Go', 'Firebase'],
     details: {
       overview: [
@@ -109,7 +109,7 @@ export const amarthaProjects: Project[] = [
     year: '2021',
     client,
     description:
-      'Self-service loan requests for borrowers, with no committee or field team validation.',
+      'Built self-service loan requests in Go for Android and web, with Midtrans payments and no committee or field team validation.',
     technologies: ['Golang', 'PostgreSQL', 'Midtrans'],
     details: {
       overview: [

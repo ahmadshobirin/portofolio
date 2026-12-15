@@ -12,8 +12,9 @@ import TechTag from './shared/TechTag.vue';
         <div class="lg:sticky lg:top-24">
           <h2 class="section-title">Experience</h2>
           <p class="text-elegant-700 leading-relaxed mb-8">
-            I build backend systems for lending and payments in Go. Before that I wrote ERP and
-            trading software in Laravel for clients in several sectors.
+            I build backend systems for lending and payments in Go, on clean and modular
+            architecture. I have co-designed and co-led platforms end to end, and earlier led ERP
+            and retail projects in Laravel, working with clients directly.
           </p>
           <SkillsList :groups="skillGroups" />
           <div class="mt-8">
